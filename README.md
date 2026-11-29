@@ -30,7 +30,7 @@
 - 9.14 CGPA (Academic Excellence) – Computer Engineering
 
 ### 📫 Connect With Me
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: in/durgeshwari-patil-39b59a258
 
 ---
 ⭐ Thanks for visiting my profile!
