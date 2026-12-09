@@ -27,7 +27,7 @@
 ### 🏆 Achievements
 - 1st Rank – MBA Semester 2
 - 3rd Rank – MBA Semester 1
-- 9.14 CGPA (Academic Excellence) – Computer Engineering
+- Academic Excellence (9.14 CGPA) – Computer Engineering
 
 ### 📫 Connect With Me
 LinkedIn: (https://www.linkedin.com/in/durgeshwari-patil-39b59a258/)
