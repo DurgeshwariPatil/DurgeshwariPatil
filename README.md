@@ -87,7 +87,7 @@ A gamified study planner web application.
 
 | 🥇 | 🥉 | 🌟 |
 |:---:|:---:|:---:|
-| **1st Rank** | **3rd Rank** | **9.14 CGPA** |
+| **1st Rank** | **3rd Rank** | **9.14 CGPA (Academic Excellence)** |
 | MBA Semester 2 | MBA Semester 1 | Computer Engineering |
 
 </div>
